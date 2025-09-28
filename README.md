@@ -46,7 +46,7 @@ This solution is scalable and contributes to **smart city initiatives** by impro
 
 1. **Clone the Repository**
 ```bash
-git clone https://github.com/ernesthenry/traffic-monitoring-ai
+git clone https://github.com/ernesthenry/Traffic-Monitoring-System
 cd traffic-monitoring-ai
 ```
 
